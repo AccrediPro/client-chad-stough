@@ -1,38 +1,38 @@
 {
   "personal_info": {
-    "first_name": "Mariska",
-    "last_name": "Goebel",
-    "phone": "+12629148904",
-    "email": "goebelfunctionalhealth@gmail.com"
+    "first_name": "Chad",
+    "last_name": "Stough",
+    "phone": "",
+    "email": ""
   },
   "professional_info": {
-    "coaching_title": "Certified Functional Medicine Coach",
-    "certifications": "AccrediPro Functional Medicine Coaching Certificate; Doctorate of Nursing Practice; Family Nurse Practitioner Board Certified",
-    "photos": ""
+    "coaching_title": "Certified Functional Medicine Coach, MPAS, PA-C",
+    "certifications": "Physician Assistant-Certified (PA-C), Certified Functional Medicine Coach (CFMC), Certified Metabolic Health and Blood Sugar Coach",
+    "photos": "Uploaded (727D28CA via Typeform) — placeholder used"
   },
   "about": {
-    "story": "I began my career as an ICU nurse and went on to earn my Doctorate of Nursing Practice and Family Nurse Practitioner board certification. My personal experience with Hashimoto's hypothyroidism, PCOS, and endometriosis — and the frustration of being told my labs were 'normal' — led me to functional medicine. I now combine my clinical training with functional medicine coaching to help women find the root cause of their thyroid and hormonal symptoms.",
-    "who_you_help": "Women 30-50 struggling with thyroid dysfunction and hormonal imbalance who have been told their labs are 'normal' but continue to struggle with chronic symptoms.",
-    "what_makes_you_different": "I bring the critical thinking skills of traditional nursing and advanced practice (DNP, FNP-BC) together with functional medicine coaching to look beyond lab reference ranges and find the root cause — not just manage symptoms."
+    "story": "I became a Certified Functional Medicine Coach with a desire to be part of providing a solution for those affected by prediabetes/type 2 diabetes. This condition is near and dear to me and affects so many people, and I want to do what I can to help people enjoy life and live it to its fullest.",
+    "who_you_help": "My ideal client is aged 25-65 and is a busy professional or corporate executive that's been diagnosed with prediabetes/type 2 diabetes.",
+    "what_makes_you_different": "The Trailblaze Matrix Method is a 1:1 bio-individual metabolic optimization system. With my background in conventional medicine as a physician assistant and having the lens of a functional medicine coach, it provides a unique approach to bridge the two areas and address the root cause of the problem."
   },
   "services": {
-    "main_program": "3 Month Thyroid Optimization; Rebalancing Your Hormones in 3 Months",
-    "whats_included": "12 weekly video calls, email messaging support, personalized diet plan, customized protocol. 3-month time frame with option to extend.",
-    "price": "$1,499 per program"
+    "main_program": "Trailblaze Matrix Method — Standard Program; VIP Intensive; Trailblaze Continuum",
+    "whats_included": "Standard: Initial 60-90 min deep dive, 6 bi-weekly sessions, email/text/chat support, personalized protocol, lab review (3 months). VIP: 60-90 min deep dive + up to 8 hrs intensive + 2 follow-ups + lab review + personalized protocol. Continuum: monthly maintenance.",
+    "price": "Standard: $1,197-$1,797 (3 months, payment plans) | VIP: $2,500 (limit 4/month) | Continuum: $97-$247/month"
   },
   "social_proof": {
-    "client_success_stories": "Women with Hashimoto's, PCOS, endometriosis, and subclinical thyroid dysfunction who struggled for years with 'normal' lab results and found real answers through functional medicine coaching.",
-    "common_concerns": "\"My labs are normal\", \"I've tried everything\", \"Is this different from seeing my doctor?\""
+    "client_success_stories": "",
+    "common_concerns": "I can't afford it, I've tried everything already, Will this really work for me?"
   },
   "branding": {
-    "website_feel": "Warm, calm, professional",
-    "favorite_colors": "Sage green and warm beige",
-    "social_media": "Instagram: goebelfunctionalhealth"
+    "website_feel": "Professional and credible (expert authority), Strong and empowering (motivational)",
+    "favorite_colors": "Deep forest green and gold",
+    "social_media": ""
   },
   "call_to_action": {
-    "how_to_start": "Book a free discovery call",
-    "scheduling_tool": "",
-    "website_goal": "Sell coaching programs directly"
+    "how_to_start": "Book a free call with me first",
+    "scheduling_tool": "Practice Better (pending setup — using contact form for now)",
+    "website_goal": "Get people to book calls with me"
   },
-  "additional_notes": "Personal email: vandenbergh.mariska@gmail.com"
+  "additional_notes": "Phone and email are for internal contact only — NOT for the website. Plans to add social media and Practice Better link later."
 }

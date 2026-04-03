@@ -19,7 +19,7 @@ const coachEmail = siteConfig.coach.email;
 const socialLinks = siteConfig.social;
 ---
 
-<footer style="background-color: #1B3A5C; border-top: 2px solid #C9A96E;">
+<footer style="background-color: #1B4332; border-top: 2px solid #B8860B;">
   <div class="container mx-auto px-4 sm:px-6 lg:px-8 py-10 md:py-12 lg:py-16">
     <div class="grid grid-cols-1 md:grid-cols-3 gap-8 lg:gap-12">
       <!-- Brand Column -->
@@ -28,17 +28,12 @@ const socialLinks = siteConfig.social;
           href="/"
           class="inline-flex items-center gap-3 transition-opacity hover:opacity-90"
         >
-          <img
-            src={siteConfig.images.logo}
-            alt="Goebel Functional Health"
-            class="h-12 lg:h-14 w-auto rounded"
-          />
           <span class="font-heading text-xl lg:text-2xl font-semibold" style="color: #FAF6EF;">
             {siteConfig.coach.name}
           </span>
         </a>
         <p class="mt-3 font-body text-sm leading-relaxed" style="color: rgba(250,246,239,0.75);">
-          Transformational Health and Success Coach helping motivated individuals find work-life balance, health, and confidence.
+          Certified Functional Medicine Coach, MPAS, PA-C helping busy professionals achieve lasting metabolic health through the Trailblaze Matrix Method.
         </p>
         <!-- Social Media Links -->
         <div class="mt-4 flex items-center gap-3">
@@ -47,7 +42,7 @@ const socialLinks = siteConfig.social;
               href={social.url}
               target="_blank"
               rel="noopener noreferrer"
-              class="inline-flex items-center justify-center w-9 h-9 rounded-full transition-colors" style="background-color: rgba(152,216,170,0.2); color: #98D8AA;" onmouseenter="this.style.backgroundColor='rgba(152,216,170,0.4)'" onmouseleave="this.style.backgroundColor='rgba(152,216,170,0.2)'"
+              class="inline-flex items-center justify-center w-9 h-9 rounded-full transition-colors" style="background-color: rgba(133,194,161,0.2); color: #85c2a1;" onmouseenter="this.style.backgroundColor='rgba(133,194,161,0.4)'" onmouseleave="this.style.backgroundColor='rgba(133,194,161,0.2)'"
               aria-label={`Follow on ${social.name}`}
             >
               <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
@@ -82,11 +77,11 @@ const socialLinks = siteConfig.social;
         <h3 class="font-heading text-lg font-semibold mb-4" style="color: #FAF6EF;">Get in Touch</h3>
         <div class="space-y-3">
           <a
-            href={`mailto:${coachEmail}`}
+            href="/contact"
             class="flex items-center gap-2 font-body transition-colors text-sm group" style="color: rgba(250,246,239,0.75);"
           >
             <svg
-              class="w-5 h-5 transition-colors" style="color: #98D8AA;"
+              class="w-5 h-5 transition-colors" style="color: #85c2a1;"
               fill="none"
               stroke="currentColor"
               viewBox="0 0 24 24"
@@ -99,10 +94,10 @@ const socialLinks = siteConfig.social;
                 d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"
               />
             </svg>
-            <span>{coachEmail}</span>
+            <span>Book a Free Discovery Call</span>
           </a>
           <p class="font-body text-xs" style="color: rgba(250,246,239,0.5);">
-            I'd love to hear from you. Feel free to reach out anytime!
+            I'd love to hear from you. Use the contact form to get started!
           </p>
         </div>
       </div>

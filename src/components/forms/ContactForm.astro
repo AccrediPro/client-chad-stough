@@ -35,6 +35,11 @@ const retryId = `${id}-retry`;
 
 <div class={cn('contact-form-wrapper', className)} data-contact-form>
   <form id={formId} class="space-y-6">
+    <!-- Honeypot spam protection — hidden from real users, filled by bots -->
+    <div style="display:none" aria-hidden="true">
+      <label for="company_fax">Leave this blank</label>
+      <input type="text" id="company_fax" name="company_fax" tabindex="-1" autocomplete="off" />
+    </div>
     <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
       <Input
         name="name"
@@ -174,7 +179,7 @@ const retryId = `${id}-retry`;
       return {
         isValid: Object.keys(errors).length === 0,
         errors,
-        data: { name, email, phone: formData.get('phone')?.toString().trim() || '', message }
+        data: { name, email, phone: formData.get('phone')?.toString().trim() || '', message, company_fax: formData.get('company_fax')?.toString() || '' }
       };
     }
 
